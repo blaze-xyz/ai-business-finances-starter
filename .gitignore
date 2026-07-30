@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# OS junk
+.DS_Store
+
+# Your real financial docs never get committed.
+# Everything in docs/ is ignored except the placeholder.
+docs/*
+!docs/.gitkeep
+
+# Real output at the repo root is ignored.
+# The tracked example in examples/output/ is not affected by this.
+/output/*.csv

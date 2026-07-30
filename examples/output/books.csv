@@ -1,0 +1,11 @@
+date,description,amount,category,deductible,source_doc,confidence
+2026-05-02,Stripe payout - customer sales,1240.00,Income,no,bank-statement-may.md,high
+2026-05-03,Figma monthly subscription,-15.00,Software,yes,bank-statement-may.md,high
+2026-05-05,Delta Air Lines - flight to expo,-318.40,Travel,yes,receipts.md,high
+2026-05-07,Blue Bottle Cafe - client meeting,-24.75,Meals,yes,receipts.md,high
+2026-05-10,Staples - printer paper and pens,-47.90,Office,yes,receipts.md,high
+2026-05-12,Upwork - freelance designer,-450.00,Contractors,yes,bank-statement-may.md,high
+2026-05-15,Stripe payout - customer sales,2010.00,Income,no,bank-statement-may.md,high
+2026-05-18,Uber - ride to client office,-22.30,Travel,yes,bank-statement-may.md,medium
+2026-05-22,Amazon - office chair,-139.99,Office,yes,receipts.md,high
+2026-05-28,Unknown charge - WWW.QX9SHOP.COM,-63.00,Other,no,bank-statement-may.md,low
